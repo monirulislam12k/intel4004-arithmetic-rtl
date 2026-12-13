@@ -1,0 +1,29 @@
+# Local Python environments and caches
+/AGENTS.md
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Temporary/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+*.bak
+*~
+
+# Simulation outputs (the reviewed candidate waveform is intentionally retained)
+*.vcd
+!/docs/waveforms/adder_core_candidate.vcd
+*.fst
+*.lxt
+*.lxt2
+*.vvp
+*.o
+*.out
+
+# Logs (retain the reviewed synthesis record)
+*.log
+!/results/arithmetic/adder_core_yosys.log
